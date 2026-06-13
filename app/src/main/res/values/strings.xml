@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ModularPAMI Maura Login com Shared</string>
+    <string name="titulo">Clique em logout para sair do sistema</string>
+    <string name="Logout">logout</string>
+</resources>
